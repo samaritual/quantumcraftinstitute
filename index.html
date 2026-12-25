@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quantum Craft™ Institute</title>
+<meta name="description" content="The Quantum Craft Institute is an anti-institutional institute concerned with the cultivation of agency through artistic practice, embodied knowledge, experimentation and reciprocal transmission.">
+<meta property="og:title" content="Quantum Craft™ Institute">
+<meta property="og:description" content="Experimental pedagogy: research, experimentation, transmission. Founded and stewarded by Samar Younes.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Doto:wght@400..900&family=Reenie+Beanie&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit}a:hover{color:#FF6A1A}
+.mono{font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.hand{font-family:'Reenie Beanie',cursive;font-size:30px;line-height:.95;color:#FF6A1A}
+.sheet .hand{color:#B8430A}
+.big{font-family:'Archivo',sans-serif;font-stretch:62%;font-weight:900;text-transform:uppercase;line-height:.88;margin:0}
+.dot{font-family:'Doto',monospace;font-weight:900;line-height:1}
+.tag{font-family:'Space Mono',monospace;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;background:#B6F23A;color:#10201A;padding:3px 8px}
+.hl{background:#B6F23A;color:#10201A;padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.p{margin:0;font-size:19px;line-height:1.5;max-width:62ch}
+.btn{font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;min-height:44px;padding:0 14px;border:1.5px solid currentColor;background:transparent;color:inherit;cursor:pointer;border-radius:999px}
+.sheet .btn{color:#10201A}
+.body{display:flex;flex-direction:column;gap:22px}
+.cut{position:absolute;background:none;border:0;padding:0;color:inherit;cursor:pointer;text-align:center;animation:bob 9s ease-in-out infinite alternate}
+.ghost{position:absolute;left:0;top:0;width:100%;filter:grayscale(1) contrast(1.3);animation:drift 7s ease-in-out infinite alternate}
+.g1{opacity:.3;transform:translate(10%,7%) scale(1.07)}.g2{opacity:.16;transform:translate(-9%,11%) scale(.93);animation-duration:11s}
+.rz{position:absolute;pointer-events:none;filter:invert(1);mix-blend-mode:screen;animation:sway 16s ease-in-out infinite alternate}
+.bit{position:absolute;pointer-events:none}
+.blob{font-family:'Archivo',sans-serif;font-stretch:62%;font-weight:900;text-transform:uppercase;line-height:.9;min-height:48px;padding:14px 22px;border:1.5px solid currentColor;color:inherit;background:transparent;cursor:pointer;text-align:left;animation:bob 10s ease-in-out infinite alternate}
+.tab{font-family:'Space Mono',monospace;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;min-height:44px;padding:0 12px;border:0;border-radius:999px;background:transparent;color:#ECE8DC;cursor:pointer}
+.qbtn{all:unset;cursor:pointer}.qbtn:focus-visible{outline:2px solid #B6F23A;outline-offset:6px}
+.moon{animation:spin 90s linear infinite}@keyframes spin{from{rotate:0deg}to{rotate:360deg}}
+.piece{position:absolute;background:none;border:0;padding:0;cursor:grab;touch-action:none;-webkit-user-select:none;user-select:none}.piece:active{cursor:grabbing}.piece:focus-visible{outline:2px solid #B6F23A;outline-offset:4px}
+.plate{border:1px solid #ECE8DC40;background:#0B151299;padding:clamp(16px,2.6vw,30px);display:flex;flex-direction:column;gap:16px;box-sizing:border-box}.flat .plate{background:#fff;border-color:#5C635C}
+.plate-h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;align-items:baseline}
+.num{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.08em;color:#FF6A1A}.fn{font-family:'Space Mono',monospace;font-size:11px;line-height:1.7;color:#F2A766}.flat .num,.flat .fn{color:#5C635C}
+.field{min-height:44px;padding:0 14px;font-size:17px;border:1.5px solid currentColor;background:transparent;color:inherit;box-sizing:border-box}
+.dial{-webkit-appearance:none;appearance:none;position:relative;display:block;width:100%;height:44px;margin:0;background:transparent;cursor:ew-resize}.dial::-webkit-slider-runnable-track{height:3px;border-radius:2px;background:#ECE8DC}.dial::-moz-range-track{height:3px;border-radius:2px;background:#ECE8DC}.flat .dial::-webkit-slider-runnable-track{background:#10201A}.flat .dial::-moz-range-track{background:#10201A}.dial::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:38px;margin-top:-17.5px;border-radius:8px;border:0;background:#B6F23A}.dial::-moz-range-thumb{width:16px;height:38px;border-radius:8px;border:0;background:#B6F23A}.dial:focus-visible{outline:2px solid #B6F23A;outline-offset:4px}
+.proto{position:absolute;left:0;bottom:0;width:min(430px,44%);z-index:4}@media (max-width:760px){.proto{position:static;width:auto;margin-top:14px}}
+.orb{position:absolute;left:50%;top:50%;translate:-50% -50%;border:1px dashed #ECE8DC70;border-radius:50%;transition:opacity .4s}.flat .orb{border-color:#5C635C}
+.chipn{position:absolute;translate:-50% -50%;display:inline-flex;gap:7px;align-items:center;white-space:nowrap;font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.04em;padding:5px 9px 5px 8px;background:#0B1512;border:1px solid #ECE8DC40;transition:opacity .4s;z-index:3}.flat .chipn{background:#fff;border-color:#5C635C}
+.cd{display:inline-block;width:8px;height:8px;border-radius:50%;flex:none}
+.sw{width:54px;aspect-ratio:3/4;padding:0;border:1px solid #ECE8DC55;cursor:pointer;background-size:cover;background-position:center}.kl{position:absolute;inset:0;background-size:cover;background-position:center;-webkit-mask-repeat:repeat;mask-repeat:repeat}
+.logrow{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;padding:13px 0;border-top:1px solid #ECE8DC30}.lgd{flex:0 0 104px}.lgt{flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:5px}.lgh{font-family:'Archivo',sans-serif;font-stretch:75%;font-weight:800;font-size:clamp(18px,2vw,24px);line-height:1.08}.lgs{font-size:11px;line-height:1.5;opacity:.75}.lgk{flex:0 0 auto;display:inline-flex;gap:6px;align-items:center}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0 28px}.flow div{font-family:'Space Mono',monospace;font-size:12px;line-height:1.5;padding:9px 0;border-top:1px dotted currentColor}
+.erow{display:flex;flex-wrap:wrap;gap:16px 36px;padding:30px 0;border-top:1px solid currentColor}.ecol1{flex:0 0 190px;display:flex;flex-direction:column;gap:8px}.ecol2{flex:2 1 320px;min-width:0;display:flex;flex-direction:column;gap:12px}.ecol3{flex:1 1 240px;min-width:0;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.elink{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1.5px solid currentColor;border-radius:999px;text-decoration:none}
+.pubrow{display:flex;gap:18px;align-items:baseline;padding:12px 0;border-top:1px dotted currentColor;text-decoration:none;font-size:17px;line-height:1.3;min-height:44px;box-sizing:border-box}.pubrow .mono{flex:0 0 110px}
+.tx_g_woven{background-image:url(assets/g_woven.jpg)}
+.tx_g_ikat{background-image:url(assets/g_ikat.jpg)}
+.tx_g_resist{background-image:url(assets/g_resist.jpg)}
+.tx_g_patch{background-image:url(assets/g_patch.jpg)}
+.tx_g_leaf{background-image:url(assets/g_leaf.jpg)}
+.tx_s_diamond{background-image:url(assets/s_diamond.jpg)}
+.tx_s_floral{background-image:url(assets/s_floral.jpg)}
+.tx_s_suzani{background-image:url(assets/s_suzani.jpg)}
+.tx_s_animals{background-image:url(assets/s_animals.jpg)}
+.tx_s_geo{background-image:url(assets/s_geo.jpg)}
+.tx_s_butterfly{background-image:url(assets/s_butterfly.jpg)}
+.mk_dots0{-webkit-mask-image:radial-gradient(circle closest-side,#000 0 44%,transparent 48%);mask-image:radial-gradient(circle closest-side,#000 0 44%,transparent 48%)}
+.mk_dots1{-webkit-mask-image:radial-gradient(circle closest-side,#000 0 68%,transparent 72%);mask-image:radial-gradient(circle closest-side,#000 0 68%,transparent 72%)}
+.mk_dots2{-webkit-mask-image:radial-gradient(circle closest-side,#000 0 94%,transparent 98%);mask-image:radial-gradient(circle closest-side,#000 0 94%,transparent 98%)}
+.mk_ovals0{-webkit-mask-image:radial-gradient(ellipse closest-side,#000 0 44%,transparent 48%);mask-image:radial-gradient(ellipse closest-side,#000 0 44%,transparent 48%)}
+.mk_ovals1{-webkit-mask-image:radial-gradient(ellipse closest-side,#000 0 68%,transparent 72%);mask-image:radial-gradient(ellipse closest-side,#000 0 68%,transparent 72%)}
+.mk_ovals2{-webkit-mask-image:radial-gradient(ellipse closest-side,#000 0 94%,transparent 98%);mask-image:radial-gradient(ellipse closest-side,#000 0 94%,transparent 98%)}
+.mk_strips{-webkit-mask-image:repeating-linear-gradient(115deg,#000 0 8%,transparent 8% 24%);mask-image:repeating-linear-gradient(115deg,#000 0 8%,transparent 8% 24%)}
+.mk_leaf{-webkit-mask-image:url(assets/bot_c.png);mask-image:url(assets/bot_c.png)}
+.door{flex:1 1 230px;min-width:0;display:flex;flex-direction:column;gap:12px;padding:24px;color:#10201A}
+@keyframes bob{from{translate:0 0;rotate:-1.5deg}to{translate:1.5% -5px;rotate:2deg}}
+@keyframes drift{from{translate:0 0}to{translate:5% -4%}}
+@keyframes sway{from{rotate:-3deg;scale:1}to{rotate:3deg;scale:1.05}}
+@keyframes pulse{from{scale:1}to{scale:1.08}}
+@keyframes pE{from{translate:0 0}to{translate:22px 0;scale:.96}}@keyframes pW{from{translate:0 0}to{translate:-22px 0;scale:.96}}
+@keyframes pS{from{translate:0 0}to{translate:0 20px;scale:.96}}@keyframes pN{from{translate:0 0}to{translate:0 -20px;scale:.96}}
+@keyframes pSE{from{translate:0 0}to{translate:18px 16px;scale:.96}}@keyframes pSW{from{translate:0 0}to{translate:-18px 16px;scale:.96}}
+@keyframes pNE{from{translate:0 0}to{translate:18px -16px;scale:.96}}@keyframes pNW{from{translate:0 0}to{translate:-18px -16px;scale:.96}}
+@keyframes grow{from{stroke-dashoffset:140}to{stroke-dashoffset:0}}
+.flat *,.still *{animation:none!important}.flat .ghost,.flat .rz{display:none}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<noscript>Quantum Craft™ Institute. This page needs JavaScript. Contact: samaritual.com/connect</noscript>
+<script src="preact.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
