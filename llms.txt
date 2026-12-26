@@ -20,8 +20,8 @@ the institute manifold · three protocols
 Transmission and Germination
 Experimental learning, mentorship, articulatory intelligence, intensive cultivation and the development of capacity for independent judgment and intervention.
 Banu Musa ibn Shakir, the instrument which plays by itself · © ZKM | Center for Art and Media Karlsruhe. Photo: Tobias Wootton
-### Harold Cohen’s AARON
-A painter’s habits, written as code, draw by rules.
+### al-Jazari
+Automata and a programmable musical machine.
 ### FAR
 Future Ancestors Radio
 Sonic archaeology, listening, resonance and call-and-response cognition. Sound as a threshold into embodied and collective inquiry.
@@ -38,16 +38,16 @@ A room, an archive, a body, an algorithm, an economic constraint, a bureaucracy,
 Craft cognition is the visceral and embodied capacity to weigh material by its behavior, sense its resistance, recognize its particular possibilities and intervene through iterative call and response.
 Quantum Craft involves an ongoing council of heterogeneous intelligences, navigated through embodied sensing and articulatory intelligence. Ancestral, ecological, artisanal and synthetic forms of knowing enter into relation without requiring assimilation into a single epistemological system.
 ### Recurring operations
-Cognitive undomestication and epistemic rewilding
-Rhizomatic and kaleidoscopic thinking
+Mutation with provenance
+Contextual code-switching and operating through the cracks
 Pattern bending, corruption, hacking and counter-gestures
 Silk Road reciprocity: accumulation through encounter without severance
-Transcultural excavation
-Mutation with provenance
 Technological disobedience
 Empirical critique through material encounter
+Rhizomatic and kaleidoscopic thinking
+Transcultural excavation
+Cognitive undomestication and epistemic rewilding
 Friction, doubt, play, wandering and opacity
-Contextual code-switching and operating through the cracks
 These operations mutate according to the material and conditions encountered. Quantum Craft should never become a rigid sequence of prescribed steps.
 ### Agency as the evolving inquiry
 The original emphasis on preserving cultural complexity under conditions of computational and colonial flattening has expanded into a wider investigation of the infrastructures of agency.
@@ -65,7 +65,7 @@ Can the very technologies capable of concentrating cultural and economic power b
 Generative and agentic systems are worth working through because their distinct material behaviors make certain forms of association, recombination, anomaly, mutation and delegated action possible in ways other media cannot.
 These capacities coexist with their inherited classifications, extractive infrastructures, probabilistic defaults, convergent tendencies, environmental costs and capacity to condition human perception.
 The inquiry extends beyond what a machine produces to what prolonged inhabitation of a synthetic cognitive environment does to the person working through it.
-### Which epistemologies disappear through the demand for machine legibility?
+### How do our questions change?
 nothing leaves this page. each response would choose whether it circulates or stays withheld.
 The same posture applies to news media, recommendation systems, institutional classifications, disciplinary conventions, cultural narratives and other environments capable of domesticating cognition.
 ### Provenance, memory, counter-archives
@@ -316,9 +316,11 @@ Maker's space design week · NYU Tandon School of Engineering · Brooklyn
 threads · third places · social infrastructure · spatial cognition
 titles as logged on the Quantum Craft™ Calendar. dots mark the protocol each one was filed under. each link is the one the calendar record itself points to, or a recording of the event. threads are present-day research tags, laid over titles kept as they were written at the time.
 on record · the set
-10 recordings
+11 recordings
 ### Talks and conversations, as their hosts recorded them
-CH 01 · Is it time to reconsider contemporary art? · Doha Debates · Al Jazeera English · 2026 · 48 min
+CH 01 · Future Ancestors · Exploring Memory, Identity & Technology at Sorbonne University Abu Dhabi · Sorbonne University Abu Dhabi · 2026 · 1 min
+Future Ancestors · Exploring Memory, Identity & Technology at Sorbonne University Abu Dhabi
+Sorbonne University Abu Dhabi · published 2026 · 1 min
 Doha Debates · Al Jazeera English · published 2026 · 48 min
 Contemporary art: Progressive or pointless?
 Doha Debates · published 2026 · 2 h 15
@@ -334,9 +336,10 @@ Art Has Something To Tell That AI Doesn’t
 Briar Prestidge · published 2024 · 51 min
 Live with Samar Younes, founder of Samaritual
 Ghalia Boustani · published 2022 · 44 min
+10
 Your Career in Ethical Fashion: Navigating the Journey. Creative Direction with SHOWFIELDS
 Fashion Revolution USA · published 2021 · 1 h 02
-10
+11
 Doing the Work: Diversity by Design
 Planoly · published 2020 · 50 min
 the set stays off until you switch it on. once it is on, the picture comes from YouTube, and YouTube can see you watching. each recording belongs to the host named beside it.

@@ -460,6 +460,7 @@ class Component extends DCLogic {
       logRows: logRows, tagBtns: tagBtns, yrBtns: yrBtns, showNext: showNext, logN: logN, logNote: 'titles as logged on the Quantum Craft\u2122 Calendar. dots mark the protocol each one was filed under. each link is the one the calendar record itself points to, or a recording of the event. threads are present-day research tags, laid over titles kept as they were written at the time.', goLog: go('room'), talkN: LOG.filter((x) => x[3] !== 'Quantum Craft Institute' && !/exhibition launch|AI Art Magazine/.test(x[2])).length + ' talks, panels and workshops hosted by others since 2023, each one in the transmission log',
       ts: { q: '\u201c' + TS[ti][0] + '\u201d', who: TS[ti][1] }, tsN: (ti + 1) + '/' + TS.length, tsNext: () => this.setState({ ti: ((this.state.ti || 0) + 1) % TS.length }) };
     const TVS = [
+      ['TfDOT3o4JiQ', 'Future Ancestors · Exploring Memory, Identity & Technology at Sorbonne University Abu Dhabi', 'Sorbonne University Abu Dhabi', '2026', '1 min'],
       ['352DIUX4QMk', 'Is it time to reconsider contemporary art?', 'Doha Debates · Al Jazeera English', '2026', '48 min'],
       ['nA2iK2m04iA', 'Contemporary art: Progressive or pointless?', 'Doha Debates', '2026', '2 h 15'],
       ['E3UXUeD1kuE', 'Future Sense Now, with Samar Younes · UN Human Solidarity Day', 'The Futures Forum', '2025', '56 min'],
