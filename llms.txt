@@ -16,18 +16,18 @@ Everything drifts.
 Cut-outs are pulled toward the moon.
 The ground follows the sky over Brooklyn and Beirut.
 the institute manifold · three protocols
-### SUFRA
-The Excavation Table
-Material cognition, gathering, food, objects, textiles, storytelling and reciprocal exchange as conditions for generating collective knowledge.
+### IMAGINAOLGY
+Transmission and Germination
+Experimental learning, mentorship, articulatory intelligence, intensive cultivation and the development of capacity for independent judgment and intervention.
 Banu Musa ibn Shakir, the instrument which plays by itself · © ZKM | Center for Art and Media Karlsruhe. Photo: Tobias Wootton
 ### Banu Musa
 A flute that plays itself from a pinned cylinder.
 ### FAR
 Future Ancestors Radio
 Sonic archaeology, listening, resonance and call-and-response cognition. Sound as a threshold into embodied and collective inquiry.
-### IMAGINAOLGY
-Transmission and Germination
-Experimental learning, mentorship, articulatory intelligence, intensive cultivation and the development of capacity for independent judgment and intervention.
+### SUFRA
+The Excavation Table
+Material cognition, gathering, food, objects, textiles, storytelling and reciprocal exchange as conditions for generating collective knowledge.
 
 ## Quantum Craft
 
@@ -38,16 +38,16 @@ A room, an archive, a body, an algorithm, an economic constraint, a bureaucracy,
 Craft cognition is the visceral and embodied capacity to weigh material by its behavior, sense its resistance, recognize its particular possibilities and intervene through iterative call and response.
 Quantum Craft involves an ongoing council of heterogeneous intelligences, navigated through embodied sensing and articulatory intelligence. Ancestral, ecological, artisanal and synthetic forms of knowing enter into relation without requiring assimilation into a single epistemological system.
 ### Recurring operations
-Empirical critique through material encounter
 Contextual code-switching and operating through the cracks
-Mutation with provenance
-Technological disobedience
 Silk Road reciprocity: accumulation through encounter without severance
-Rhizomatic and kaleidoscopic thinking
-Friction, doubt, play, wandering and opacity
+Mutation with provenance
 Cognitive undomestication and epistemic rewilding
+Empirical critique through material encounter
 Transcultural excavation
+Friction, doubt, play, wandering and opacity
 Pattern bending, corruption, hacking and counter-gestures
+Rhizomatic and kaleidoscopic thinking
+Technological disobedience
 These operations mutate according to the material and conditions encountered. Quantum Craft should never become a rigid sequence of prescribed steps.
 ### Agency as the evolving inquiry
 The original emphasis on preserving cultural complexity under conditions of computational and colonial flattening has expanded into a wider investigation of the infrastructures of agency.
@@ -65,7 +65,7 @@ Can the very technologies capable of concentrating cultural and economic power b
 Generative and agentic systems are worth working through because their distinct material behaviors make certain forms of association, recombination, anomaly, mutation and delegated action possible in ways other media cannot.
 These capacities coexist with their inherited classifications, extractive infrastructures, probabilistic defaults, convergent tendencies, environmental costs and capacity to condition human perception.
 The inquiry extends beyond what a machine produces to what prolonged inhabitation of a synthetic cognitive environment does to the person working through it.
-### Which epistemologies disappear through the demand for machine legibility?
+### What becomes easier to imagine?
 nothing leaves this page. each response would choose whether it circulates or stays withheld.
 The same posture applies to news media, recommendation systems, institutional classifications, disciplinary conventions, cultural narratives and other environments capable of domesticating cognition.
 ### Provenance, memory, counter-archives
@@ -314,7 +314,7 @@ threads · cultural entrepreneurship · craft cognition · economic agency
 ### The Third Place: talk and micro-workshop
 Maker's space design week · NYU Tandon School of Engineering · Brooklyn
 threads · third places · social infrastructure · spatial cognition
-titles as logged on the Quantum Craft™ Calendar. dots mark the protocol each one was filed under. each link is the one the calendar record itself points to, or a recording of the event. threads are present-day research tags, laid over titles kept as they were written at the time.
+titles as logged on the Quantum Craft™ Calendar. the small cut-outs mark the protocol each one was filed under. each link is the one the calendar record itself points to, or a recording of the event. threads are present-day research tags, laid over titles kept as they were written at the time.
 on record · the set
 11 recordings
 ### Talks and conversations, as their hosts recorded them
@@ -406,9 +406,35 @@ the map shows agency as a distribution of authority, knowledge, responsibility a
 three movements, as taught at Sorbonne University Abu Dhabi: excavate, seed dissonance, compose
 grounded in more than two decades and more than 600 environments composed and directed across cultures, materials, disciplines and economic systems
 on record: IMAGINAOLGY sessions with creative teams at Anthropologie, Urban Outfitters and MA'AM Creative, 2023 to 2024
+bookable laboratories
+for teams
+### IMAGINAOLGY for teams
+For creative teams navigating how computational systems participate in their work, while preserving the situated judgment, cultural specificity and accumulated intelligence that distinguish their practice.
+Three laboratories of two and a half hours each, for a team that already works with image and language models and is beginning to investigate agents, code and programmable environments. Each one runs on the team's own material: its archive, its references and the decisions it makes every week.
+laboratory 01
+Excavate
+What the machinery inherited, and what the team refuses to hand over. Image and language models, worked against the team's own archive.
+laboratory 02
+Seed dissonance
+Counter-protocols practiced on live work: the anachronism, the mutation, friction between two knowledges.
+laboratory 03
+Compose
+Agents and code. The team writes the rules its agents run on, builds one experimental prototype, and maps what gets delegated, what becomes agentic and what stays by hand.
+what the team holds at the end
+Its own counter-rules, one experimental prototype, a first map of what it delegates, what becomes agentic and what stays by hand, and a record of transmission for each participant.
+$3,000
+a single laboratorystarting rate per team
+$7,800
+the three-laboratory sequencestarting rate per team
+up to 12
+participants includedin the starting rate
+additional participants and larger institutional groups by arrangement. online or on site. travel and extended customization quoted separately. earlier sessions on record with creative teams at Anthropologie, Urban Outfitters and MA'AM Creative, 2023 to 2024.
 museums, universities and cultural spaces
 ### Host one of the Institute's protocols
-FAR · sonic archaeology, listening, call and responseSUFRA · the excavation table: food, objects, textiles, storytellingIMAGINAOLGY · experimental learning and intensive cultivationparticipatory artistic investigations such as ANAMUTRA
+FAR · sonic archaeology, listening, call and response
+SUFRA · the excavation table: food, objects, textiles, storytelling
+IMAGINAOLGY · experimental learning and intensive cultivation
+participatory artistic investigations such as ANAMUTRA
 on record: Sorbonne University Abu Dhabi, solo exhibition and IMAGINAOLGY: Computing as Material, November to December 2026 · Dubai Future Forum, textile excavation, 2024 · Resonance 001 Brooklyn–Beirut, April 2026
 artists, designers and practitioners
 ### Mentorship
