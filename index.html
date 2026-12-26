@@ -92,6 +92,36 @@ button.elink{background:none;color:inherit;cursor:pointer}button.elink:hover{col
 .inqg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px 18px;align-items:end}.inqg label{display:flex;flex-direction:column;gap:6px}.inqg .field{width:100%}
 #inq{scroll-margin-top:96px}
 .btn:focus-visible,.tab:focus-visible,.elink:focus-visible,.field:focus-visible,a:focus-visible{outline:2px solid #B6F23A;outline-offset:3px}.flat .btn:focus-visible,.flat .tab:focus-visible,.flat .elink:focus-visible,.flat .field:focus-visible,.flat a:focus-visible,.flat .piece:focus-visible{outline-color:#10201A}
+.tvwrap{display:flex;flex-wrap:wrap;gap:28px 40px;align-items:flex-start}
+.tvset{flex:1 1 400px;max-width:640px;min-width:0;display:flex;flex-direction:column;align-items:center}
+.tvant{position:relative;width:40%;height:58px}.tvant i{position:absolute;bottom:0;left:50%;width:2px;height:64px;margin-left:-1px;background:#ECE8DC;transform-origin:bottom center}.tvant i:first-child{rotate:-32deg}.tvant i:last-child{rotate:32deg}.tvant i::after{content:'';position:absolute;top:-4px;left:-3px;width:8px;height:8px;border-radius:50%;background:#B6F23A}
+.tvcab{width:100%;box-sizing:border-box;background:#8A4417;border:2px solid #ECE8DC;border-radius:28px;padding:clamp(10px,2vw,18px);display:flex;gap:clamp(8px,1.6vw,16px);align-items:stretch}
+.tvscr{position:relative;flex:1 1 auto;min-width:0;aspect-ratio:4/3;background:#0B1512;border-radius:9% / 12%;overflow:hidden;border:3px solid #10201A}
+.tvscr iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.tvoff{position:absolute;inset:0;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:8%;box-sizing:border-box;text-align:center;color:#ECE8DC;background:#0B1512;border:0;cursor:pointer;font:inherit}
+.tvoff::before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(0deg,#ECE8DC12 0 1px,transparent 1px 4px),radial-gradient(#ECE8DC26 1px,transparent 1.5px);background-size:auto,5px 5px;animation:tvsnow .45s steps(3) infinite;pointer-events:none}
+.tvoff>span{position:relative}
+@keyframes tvsnow{to{background-position:0 4px,5px 3px}}
+.tvside{flex:0 0 clamp(52px,9vw,78px);display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:8px;padding:2px 0}
+.tvknob{width:clamp(44px,7vw,58px);height:clamp(44px,7vw,58px);border-radius:50%;border:2px solid #10201A;background:#ECE8DC;cursor:pointer;position:relative;padding:0;transition:rotate .35s}
+.tvknob::after{content:'';position:absolute;left:50%;top:5px;width:3px;height:34%;margin-left:-1.5px;background:#10201A;border-radius:2px}
+.tvlab{font-family:'Space Mono',monospace;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:#ECE8DC;text-align:center;line-height:1.3}
+.tvgr{width:70%;flex:1 1 20px;max-height:54px;background:repeating-linear-gradient(0deg,#10201A 0 2px,transparent 2px 7px)}
+.tvpow{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;min-width:44px;min-height:44px;border-radius:50%;border:2px solid #10201A;background:#10201A;color:#ECE8DC;cursor:pointer;padding:0}
+.tvpow[aria-pressed=true]{background:#B6F23A;color:#10201A}
+.tvlegs{display:flex;justify-content:space-between;width:62%;height:18px}.tvlegs i{width:9px;height:100%;background:#ECE8DC}.tvlegs i:first-child{transform:skewX(14deg)}.tvlegs i:last-child{transform:skewX(-14deg)}
+.tvrow{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding:10px 0;border-top:1px solid #ECE8DC30}.flat .tvrow{border-color:#5C635C}
+.tvn{flex:0 0 30px}
+.tvt{font-family:'Archivo',sans-serif;font-stretch:75%;font-weight:800;font-size:clamp(16px,1.7vw,20px);line-height:1.12;color:inherit;text-decoration:none}.tvt:hover{text-decoration:underline}
+.tvknob:focus-visible,.tvoff:focus-visible,.tvpow:focus-visible{outline:2px solid #B6F23A;outline-offset:3px}
+.tvfig{position:relative;width:100%;margin:0 auto}
+.tvscr2{position:absolute;overflow:hidden;background:#0B1512}
+.tvscr2 iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.tvhot{position:absolute;aspect-ratio:1;border-radius:50%;border:0;background:transparent;cursor:pointer;padding:0}
+.tvhot:hover,.tvhot:focus-visible{box-shadow:0 0 0 2px #B6F23A;outline:none}
+.tvwide{position:relative;width:100%;aspect-ratio:16/9;background:#0B1512;margin-top:12px}.tvwide iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.sprow{display:grid;grid-template-columns:minmax(120px,.8fr) 1.2fr 1.5fr;gap:6px 18px;padding:12px 0;border-top:1px solid #ECE8DC30;font-size:15px;line-height:1.45}.flat .sprow{border-color:#5C635C}
+@media (max-width:760px){.sprow{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -113,18 +143,18 @@ button.elink{background:none;color:inherit;cursor:pointer}button.elink:hover{col
 <p>Cut-outs are pulled toward the moon.</p>
 <p>The ground follows the sky over Brooklyn and Beirut.</p>
 <p>the institute manifold · three protocols</p>
-<h3>IMAGINAOLGY</h3>
-<p>Transmission and Germination</p>
-<p>Experimental learning, mentorship, articulatory intelligence, intensive cultivation and the development of capacity for independent judgment and intervention.</p>
+<h3>SUFRA</h3>
+<p>The Excavation Table</p>
+<p>Material cognition, gathering, food, objects, textiles, storytelling and reciprocal exchange as conditions for generating collective knowledge.</p>
 <p>Banu Musa ibn Shakir, the instrument which plays by itself · © ZKM | Center for Art and Media Karlsruhe. Photo: Tobias Wootton</p>
 <h3>Banu Musa</h3>
 <p>A flute that plays itself from a pinned cylinder.</p>
 <h3>FAR</h3>
 <p>Future Ancestors Radio</p>
 <p>Sonic archaeology, listening, resonance and call-and-response cognition. Sound as a threshold into embodied and collective inquiry.</p>
-<h3>SUFRA</h3>
-<p>The Excavation Table</p>
-<p>Material cognition, gathering, food, objects, textiles, storytelling and reciprocal exchange as conditions for generating collective knowledge.</p>
+<h3>IMAGINAOLGY</h3>
+<p>Transmission and Germination</p>
+<p>Experimental learning, mentorship, articulatory intelligence, intensive cultivation and the development of capacity for independent judgment and intervention.</p>
 </section>
 <section><h2>Quantum Craft</h2>
 <h3>All conditions are material</h3>
@@ -134,16 +164,16 @@ button.elink{background:none;color:inherit;cursor:pointer}button.elink:hover{col
 <p>Craft cognition is the visceral and embodied capacity to weigh material by its behavior, sense its resistance, recognize its particular possibilities and intervene through iterative call and response.</p>
 <p>Quantum Craft involves an ongoing council of heterogeneous intelligences, navigated through embodied sensing and articulatory intelligence. Ancestral, ecological, artisanal and synthetic forms of knowing enter into relation without requiring assimilation into a single epistemological system.</p>
 <h3>Recurring operations</h3>
-<p>Mutation with provenance</p>
-<p>Pattern bending, corruption, hacking and counter-gestures</p>
+<p>Transcultural excavation</p>
+<p>Rhizomatic and kaleidoscopic thinking</p>
 <p>Cognitive undomestication and epistemic rewilding</p>
 <p>Silk Road reciprocity: accumulation through encounter without severance</p>
-<p>Technological disobedience</p>
-<p>Rhizomatic and kaleidoscopic thinking</p>
-<p>Friction, doubt, play, wandering and opacity</p>
-<p>Empirical critique through material encounter</p>
-<p>Transcultural excavation</p>
 <p>Contextual code-switching and operating through the cracks</p>
+<p>Empirical critique through material encounter</p>
+<p>Friction, doubt, play, wandering and opacity</p>
+<p>Technological disobedience</p>
+<p>Mutation with provenance</p>
+<p>Pattern bending, corruption, hacking and counter-gestures</p>
 <p>These operations mutate according to the material and conditions encountered. Quantum Craft should never become a rigid sequence of prescribed steps.</p>
 <h3>Agency as the evolving inquiry</h3>
 <p>The original emphasis on preserving cultural complexity under conditions of computational and colonial flattening has expanded into a wider investigation of the infrastructures of agency.</p>
@@ -161,7 +191,7 @@ button.elink{background:none;color:inherit;cursor:pointer}button.elink:hover{col
 <p>Generative and agentic systems are worth working through because their distinct material behaviors make certain forms of association, recombination, anomaly, mutation and delegated action possible in ways other media cannot.</p>
 <p>These capacities coexist with their inherited classifications, extractive infrastructures, probabilistic defaults, convergent tendencies, environmental costs and capacity to condition human perception.</p>
 <p>The inquiry extends beyond what a machine produces to what prolonged inhabitation of a synthetic cognitive environment does to the person working through it.</p>
-<h3>What becomes easier to imagine?</h3>
+<h3>Which contradictions are prematurely resolved?</h3>
 <p>nothing leaves this page. each response would choose whether it circulates or stays withheld.</p>
 <p>The same posture applies to news media, recommendation systems, institutional classifications, disciplinary conventions, cultural narratives and other environments capable of domesticating cognition.</p>
 <h3>Provenance, memory, counter-archives</h3>
@@ -206,7 +236,7 @@ button.elink{background:none;color:inherit;cursor:pointer}button.elink:hover{col
 </section>
 <section><h2>Transmission field</h2>
 <p>the transmission field</p>
-<h3>Where Quantum Craft™ was taught</h3>
+<h3>Where Quantum Craft™ has circulated</h3>
 <p>Quantum Craft™ Institute</p>
 <p>Spring Studios</p>
 <p>R/GA</p>
@@ -257,15 +287,17 @@ button.elink{background:none;color:inherit;cursor:pointer}button.elink:hover{col
 <p>countries</p>
 <p>transmission log · from the Quantum Craft™ Calendar</p>
 <p><a href="https://luma.com/samaritual">see what is next and subscribe on the calendar ↗</a></p>
-<p>sorted from the calendar&#x27;s own titles. mentorship is held one to one and stays off this log.</p>
+<p>sorted from the calendar&#x27;s own titles. a record can hold more than one form, so the form counts add up to more than the log. mentorship is held one to one and stays off this log.</p>
 <p>15 Jan 2027</p>
 <h3>Future Ancestors: What We Carry, with ANAMUTRA</h3>
-<p>exhibition opening · Transnatural, Alternative Intelligence · Amsterdam</p>
+<p>exhibition opening · on view to 15 Oct 2027 · Transnatural, Alternative Intelligence · Amsterdam</p>
+<p><a href="https://www.iamsterdam.com/uit/agenda/tentoonstellingen/alle-tentoonstellingen/alternative-intelligence">city listing ↗</a></p>
 <h3>ANAMUTRA</h3>
 <p>participatory artistic investigation · Beirut Art Center · Beirut</p>
 <p>25 Nov 2026</p>
 <h3>IMAGINAOLGY: Computing as Material</h3>
 <p>workshop · Sorbonne University Abu Dhabi · Abu Dhabi</p>
+<p><a href="https://www.sorbonne.ae/events/workshop-imaginaology-computing-as-material">host record ↗</a></p>
 <p>24 Nov 2026</p>
 <h3>Future Ancestors: Rewilding Intelligence</h3>
 <p>solo exhibition opening and talk · Sorbonne University Abu Dhabi · Abu Dhabi</p>
@@ -281,6 +313,7 @@ button.elink{background:none;color:inherit;cursor:pointer}button.elink:hover{col
 <p>12 May 2026</p>
 <h3>Is it time to reconsider contemporary art?</h3>
 <p>with Wafaa Bilal and more · Doha Debates · Qatar Foundation × Al Jazeera English</p>
+<p><a href="https://www.youtube.com/watch?v=352DIUX4QMk">watch the recording ↗</a></p>
 <p>19 Apr 2026</p>
 <h3>Future Ancestors Radio: Resonance 001 / Brooklyn-Beirut Frequencies</h3>
 <p>gathering · Quantum Craft Institute · online</p>
@@ -398,6 +431,40 @@ button.elink{background:none;color:inherit;cursor:pointer}button.elink:hover{col
 <p>laboratory · a facilitated investigation and a first Agency Map</p>
 <p>organizational investigation · findings, a developed Agency Map and situated counter-protocols</p>
 <p>extended advisory · protocol experimentation, direction and ongoing revision</p>
+<p>agency map · specimen 001</p>
+<p>illustrative</p>
+<h3>A cultural brand in computational transition</h3>
+<p>An illustrative scenario, composed for this page. Each investigation produces its own situated map. This one follows a single creative process, developing a new collection and translating it across a network of physical and digital environments, and traces where knowledge originates, how it moves, who exercises judgment, what becomes delegated and what is lost when a process is translated into computational form.</p>
+<p>Cultural and material research</p>
+<p>Situated observation, conversation, bodily sensing, historical knowledge</p>
+<p>safeguardPreserve field encounters and unmediated research.</p>
+<p>Archive retrieval</p>
+<p>Material samples, previous work, documented and undocumented decisions</p>
+<p>delegate, selectivelyComputational retrieval with traceable sources and restricted access.</p>
+<p>Creative experimentation</p>
+<p>Unexpected associations and the capacity to work through dissonance</p>
+<p>stretchIntroduce incompatible references and disrupt probabilistic defaults.</p>
+<p>Aesthetic and cultural judgment</p>
+<p>Tacit sensibility, discernment, contextual code-switching</p>
+<p>safeguardKeep decision-making authority situated and accountable.</p>
+<p>Material development</p>
+<p>Knowledge held by hands, makers, materials and environments</p>
+<p>slow downPreserve material testing, fabrication and the right to revise through making.</p>
+<p>Local interpretation</p>
+<p>Knowledge held by regional teams and communities</p>
+<p>distributePermit mutation according to geography.</p>
+<p>Unreleased experimentation</p>
+<p>Unformed ideas, intellectual property, sensitive cultural knowledge</p>
+<p>stealthEstablish conditions for withholding and protected experimentation.</p>
+<p>Circulation and documentation</p>
+<p>Authorship, lineage, attribution and collective contribution</p>
+<p>accumulateRecord transformations, provenance and decisions alongside the artifact.</p>
+<p>counter-protocol · specimen 001.03</p>
+<h3>Preserve the conditions for judgment</h3>
+<p>Computational agents may retrieve, juxtapose and generate possibilities from approved sources. They may not independently select, authorize or publish a creative direction.</p>
+<p>When an agent introduces a reference whose cultural origin cannot be established, that uncertainty travels with the reference. It is not resolved through confident synthetic description.</p>
+<p>Material experiments may contradict the computational proposal. Their findings return to the investigation as new knowledge.</p>
+<p>the map shows agency as a distribution of authority, knowledge, responsibility and the capacity to intervene. it carries no numerical score.</p>
 <p>three movements, as taught at Sorbonne University Abu Dhabi: excavate, seed dissonance, compose</p>
 <p>grounded in more than two decades and more than 600 environments composed and directed across cultures, materials, disciplines and economic systems</p>
 <p>on record: IMAGINAOLGY sessions with in-house creative teams at Anthropologie and Urban Outfitters, 2023 to 2024</p>

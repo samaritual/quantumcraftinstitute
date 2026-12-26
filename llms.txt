@@ -16,18 +16,18 @@ Everything drifts.
 Cut-outs are pulled toward the moon.
 The ground follows the sky over Brooklyn and Beirut.
 the institute manifold · three protocols
-### IMAGINAOLGY
-Transmission and Germination
-Experimental learning, mentorship, articulatory intelligence, intensive cultivation and the development of capacity for independent judgment and intervention.
+### SUFRA
+The Excavation Table
+Material cognition, gathering, food, objects, textiles, storytelling and reciprocal exchange as conditions for generating collective knowledge.
 Banu Musa ibn Shakir, the instrument which plays by itself · © ZKM | Center for Art and Media Karlsruhe. Photo: Tobias Wootton
 ### Banu Musa
 A flute that plays itself from a pinned cylinder.
 ### FAR
 Future Ancestors Radio
 Sonic archaeology, listening, resonance and call-and-response cognition. Sound as a threshold into embodied and collective inquiry.
-### SUFRA
-The Excavation Table
-Material cognition, gathering, food, objects, textiles, storytelling and reciprocal exchange as conditions for generating collective knowledge.
+### IMAGINAOLGY
+Transmission and Germination
+Experimental learning, mentorship, articulatory intelligence, intensive cultivation and the development of capacity for independent judgment and intervention.
 
 ## Quantum Craft
 
@@ -38,16 +38,16 @@ A room, an archive, a body, an algorithm, an economic constraint, a bureaucracy,
 Craft cognition is the visceral and embodied capacity to weigh material by its behavior, sense its resistance, recognize its particular possibilities and intervene through iterative call and response.
 Quantum Craft involves an ongoing council of heterogeneous intelligences, navigated through embodied sensing and articulatory intelligence. Ancestral, ecological, artisanal and synthetic forms of knowing enter into relation without requiring assimilation into a single epistemological system.
 ### Recurring operations
-Mutation with provenance
-Pattern bending, corruption, hacking and counter-gestures
+Transcultural excavation
+Rhizomatic and kaleidoscopic thinking
 Cognitive undomestication and epistemic rewilding
 Silk Road reciprocity: accumulation through encounter without severance
-Technological disobedience
-Rhizomatic and kaleidoscopic thinking
-Friction, doubt, play, wandering and opacity
-Empirical critique through material encounter
-Transcultural excavation
 Contextual code-switching and operating through the cracks
+Empirical critique through material encounter
+Friction, doubt, play, wandering and opacity
+Technological disobedience
+Mutation with provenance
+Pattern bending, corruption, hacking and counter-gestures
 These operations mutate according to the material and conditions encountered. Quantum Craft should never become a rigid sequence of prescribed steps.
 ### Agency as the evolving inquiry
 The original emphasis on preserving cultural complexity under conditions of computational and colonial flattening has expanded into a wider investigation of the infrastructures of agency.
@@ -65,7 +65,7 @@ Can the very technologies capable of concentrating cultural and economic power b
 Generative and agentic systems are worth working through because their distinct material behaviors make certain forms of association, recombination, anomaly, mutation and delegated action possible in ways other media cannot.
 These capacities coexist with their inherited classifications, extractive infrastructures, probabilistic defaults, convergent tendencies, environmental costs and capacity to condition human perception.
 The inquiry extends beyond what a machine produces to what prolonged inhabitation of a synthetic cognitive environment does to the person working through it.
-### What becomes easier to imagine?
+### Which contradictions are prematurely resolved?
 nothing leaves this page. each response would choose whether it circulates or stays withheld.
 The same posture applies to news media, recommendation systems, institutional classifications, disciplinary conventions, cultural narratives and other environments capable of domesticating cognition.
 ### Provenance, memory, counter-archives
@@ -112,7 +112,7 @@ for now, answers stay in this browser. next, each answer will be stored with you
 ## Transmission field
 
 the transmission field
-### Where Quantum Craft™ was taught
+### Where Quantum Craft™ has circulated
 Quantum Craft™ Institute
 Spring Studios
 R/GA
@@ -163,15 +163,17 @@ organizations
 countries
 transmission log · from the Quantum Craft™ Calendar
 see what is next and subscribe on the calendar ↗
-sorted from the calendar's own titles. mentorship is held one to one and stays off this log.
+sorted from the calendar's own titles. a record can hold more than one form, so the form counts add up to more than the log. mentorship is held one to one and stays off this log.
 15 Jan 2027
 ### Future Ancestors: What We Carry, with ANAMUTRA
-exhibition opening · Transnatural, Alternative Intelligence · Amsterdam
+exhibition opening · on view to 15 Oct 2027 · Transnatural, Alternative Intelligence · Amsterdam
+city listing ↗
 ### ANAMUTRA
 participatory artistic investigation · Beirut Art Center · Beirut
 25 Nov 2026
 ### IMAGINAOLGY: Computing as Material
 workshop · Sorbonne University Abu Dhabi · Abu Dhabi
+host record ↗
 24 Nov 2026
 ### Future Ancestors: Rewilding Intelligence
 solo exhibition opening and talk · Sorbonne University Abu Dhabi · Abu Dhabi
@@ -187,6 +189,7 @@ Futures Friends LDN #14 · Futures Friends · London
 12 May 2026
 ### Is it time to reconsider contemporary art?
 with Wafaa Bilal and more · Doha Debates · Qatar Foundation × Al Jazeera English
+watch the recording ↗
 19 Apr 2026
 ### Future Ancestors Radio: Resonance 001 / Brooklyn-Beirut Frequencies
 gathering · Quantum Craft Institute · online
@@ -305,6 +308,40 @@ A situated map of the organization's accumulated intelligence, its creative and 
 laboratory · a facilitated investigation and a first Agency Map
 organizational investigation · findings, a developed Agency Map and situated counter-protocols
 extended advisory · protocol experimentation, direction and ongoing revision
+agency map · specimen 001
+illustrative
+### A cultural brand in computational transition
+An illustrative scenario, composed for this page. Each investigation produces its own situated map. This one follows a single creative process, developing a new collection and translating it across a network of physical and digital environments, and traces where knowledge originates, how it moves, who exercises judgment, what becomes delegated and what is lost when a process is translated into computational form.
+Cultural and material research
+Situated observation, conversation, bodily sensing, historical knowledge
+safeguardPreserve field encounters and unmediated research.
+Archive retrieval
+Material samples, previous work, documented and undocumented decisions
+delegate, selectivelyComputational retrieval with traceable sources and restricted access.
+Creative experimentation
+Unexpected associations and the capacity to work through dissonance
+stretchIntroduce incompatible references and disrupt probabilistic defaults.
+Aesthetic and cultural judgment
+Tacit sensibility, discernment, contextual code-switching
+safeguardKeep decision-making authority situated and accountable.
+Material development
+Knowledge held by hands, makers, materials and environments
+slow downPreserve material testing, fabrication and the right to revise through making.
+Local interpretation
+Knowledge held by regional teams and communities
+distributePermit mutation according to geography.
+Unreleased experimentation
+Unformed ideas, intellectual property, sensitive cultural knowledge
+stealthEstablish conditions for withholding and protected experimentation.
+Circulation and documentation
+Authorship, lineage, attribution and collective contribution
+accumulateRecord transformations, provenance and decisions alongside the artifact.
+counter-protocol · specimen 001.03
+### Preserve the conditions for judgment
+Computational agents may retrieve, juxtapose and generate possibilities from approved sources. They may not independently select, authorize or publish a creative direction.
+When an agent introduces a reference whose cultural origin cannot be established, that uncertainty travels with the reference. It is not resolved through confident synthetic description.
+Material experiments may contradict the computational proposal. Their findings return to the investigation as new knowledge.
+the map shows agency as a distribution of authority, knowledge, responsibility and the capacity to intervene. it carries no numerical score.
 three movements, as taught at Sorbonne University Abu Dhabi: excavate, seed dissonance, compose
 grounded in more than two decades and more than 600 environments composed and directed across cultures, materials, disciplines and economic systems
 on record: IMAGINAOLGY sessions with in-house creative teams at Anthropologie and Urban Outfitters, 2023 to 2024
